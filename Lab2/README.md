@@ -1,7 +1,7 @@
 LAB 2 — Git Configuration and Default branch name
 
 Configure your username and email and verify your configuration
-git config --global –list
+git config --global –-list
 git config --global user.name
 git config --global user.email
 git config --global user.name "Your Name"
